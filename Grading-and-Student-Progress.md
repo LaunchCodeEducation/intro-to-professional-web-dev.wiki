@@ -34,7 +34,12 @@ Early in the class student work is stored in *replit.com*, while later in the cl
 # Grading
 
 ## Solutions
-Solutions for Unit 1 Intro to Professional Web Development are in gitlab. [Exercise and studio solutions.](https://gitlab.com/LaunchCodeEducation/intro-to-professional-web-dev-js) [Graded assignment solutions.](https://gitlab.com/LaunchCodeEducation/github-classroom-autograded-assignments/js-unit-1) Ask a LaunchCode staff member to add you to the repository.
+Solutions for Unit 1 Intro to Professional Web Development are in gitlab.
+
+[Exercise and studio solutions.](https://gitlab.com/LaunchCodeEducation/intro-to-professional-web-dev-js)
+[Graded assignment solutions.](https://gitlab.com/LaunchCodeEducation/github-classroom-autograded-assignments/js-unit-1) 
+
+Ask a LaunchCode staff member to add you to the repository.
 
 ## Attendance
 
