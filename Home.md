@@ -1,6 +1,6 @@
 # Purpose of this Wiki
 
-Inform instructors and TFs that are teaching the course [Intro to professional web dev](https://education.launchcode.org/intro-to-professional-web-dev/).
+Inform instructors and IAs that are teaching the course [Introduction to Professional Web Development in JavaScript](https://education.launchcode.org/intro-to-web-dev-curriculum/index.html).
 
 ## Contribute to this Wiki
 
