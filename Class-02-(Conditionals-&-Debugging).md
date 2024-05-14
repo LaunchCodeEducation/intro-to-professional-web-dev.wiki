@@ -36,6 +36,13 @@
    1. When would we use ``!``?
 
 ## Studio (IA Notes)
+1. Provide an overview of how studio sessions run and how to best take advantage of the time.
+   1. Tasks will be completed in GitHub. Learners will submit a single GitHub URL for everyone in their group.
+   1. Studios provide focused practice in a supervised, safe space. Students are free to explore, make mistakes, and ask for tips.
+   1. Studios are NOT graded, but active participation is essential for success in the class.
+   1. Learners may not be able to finish the entire studio in time. It's more important that they try things out and learn than it is that they check off every requirement -- only the graded assignments are reviewed and graded
+   1. Provide a quick introduction to the Data & Variables studio if the lead instructor did not already do so
+   1. Wrap-up about 10 minutes before the end and share the attendance code and go over again what they need to submit. (The single URL for the group is confusing at first, since elsewhere we stress that everything needs to be their own work.)
 1. Demonstrate pair programming first
 1. Help students successfully navigate to the right directory in their repository.
 1. Encourage best practices for variable names.
