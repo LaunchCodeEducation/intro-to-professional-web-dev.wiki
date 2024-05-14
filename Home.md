@@ -15,9 +15,9 @@ Fork the [wiki repository](https://github.com/LaunchCodeEducation/intro-to-profe
 * [Grading and Student Progress](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress)
 * [Bug and Issue Reporting](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Course-Overview-and-Structure#Bug-and-Issue-Reporting)
 
-## Lesson Specific Guides
+## Class-Specific Guides
 
-* [Lesson 1 - Data & Variables](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-1-(Data-&-Variables))
+* [Class 01 - Data & Variables](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-1-(Data-&-Variables))
 * [Lesson 2 - Conditionals & Debugging](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-2-(Conditionals-&-Debugging))
 * [Lesson 3 - Strings & Arrays](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-3-(Strings-&-Arrays))
 * [Lesson 4 - Iteration](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-4-(Iteration))
