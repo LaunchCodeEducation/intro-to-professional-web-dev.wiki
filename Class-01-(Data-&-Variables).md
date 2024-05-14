@@ -45,13 +45,8 @@
 1. Walk through the syntax and how to use ``readline-sync`` to collect user input from the console.
    1. Tell them more about what the **console** is and remind them about where to find it in VS Code.
    1. Live coding examples.
-1. Overview of how studio sessions run and how to best take advantage of the time.
-   1. Tasks will be completed in GitHub. Learners will submit a single GitHub URL for everyone in their group.
-   1. Studios provide focused practice in a supervised, safe space. Students are free to explore, make mistakes, and ask for tips.
-   1. Studios are NOT graded, but active participation is essential for success in the class.
-   1. Learners may not be able to finish the entire studio in time. It's more important that they try things out and learn than it is that they check off every requirement -- only the graded assignments are reviewed and graded
-   1. Provide a quick introduction to the Data & Variables studio if the lead instructor did not already do so
-   1. Wrap-up about 10 minutes before the end and share the attendance code and go over again what they need to submit. (The single URL for the group is confusing at first, since elsewhere we stress that everything needs to be their own work.)
+1. The studio is a *non-coding* activity.
+   1. Refer to the TF Notes and prepare a brief intro about why this activity will benefit the students.
 1. **Part-Time Students**: Graded Assignment #1 is open! With each of the six graded assignments in Unit 1, the key is to read through everything carefully and start on what you can do as soon as possible. In class, read through the instructions with your students and highlight what they are capable of doing after this class.
    1. Graded Assignment 1 has been broken into 3 parts.
 1. **Full-Time Students**:  Graded Assignment 1 will be introduced and open on Day 5.
@@ -70,6 +65,7 @@
 1. Assist groups as questions arise. Address frequent mistakes and/or questions to your whole group.
 1. Experiment with the size of studio groups, between 2-4 learners, and find what works best for your cohort. (Groups larger than 4 is not recommended, as it's too hard to ensure that everyone participates.)
 1. Make a note of any issues that occur during the studio and provide that feedback to the instructor and LaunchCode team.
+
 
 ### Lesson 1 Studio
 1. Even though this is a non-coding studio, it requires more preparation and thought than usual.
