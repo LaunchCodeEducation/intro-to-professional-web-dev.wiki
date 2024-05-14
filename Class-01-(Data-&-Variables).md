@@ -72,13 +72,4 @@
 1. Make a note of any issues that occur during the studio and provide that feedback to the instructor and LaunchCode team.
 
 ### Lesson 1 Studio
-1. Demonstrate pair programming first
-1. Help students successfully navigate to the right directory in their repository.
-1. Encourage best practices for variable names.
-1. Studios are NOT graded, but for this first task, you should do a visual check of each student's output. The best time to do this is during the studio!
-1. Common mistake:
-   1. Some students will miss the idea of using variables to create the output. Instead, they will hard code the data values into the ``console.log`` statements.
-   1. Encourage the students to use variables, and explain that doing so allows the output to reflect any changes in the data.
-   1. When the students run their code for you, ask them to change ``astronautCount`` to a different number (like 3), and then verify that the output reflects the new value.
-1. Recognize any clever ideas that the students use to print the tedious parts of the output.
-1. Even though you do a visual check of the code, students should still "Submit" the GitHub URL in Canvas. That way, they preserve a record of their participation.
+TK
