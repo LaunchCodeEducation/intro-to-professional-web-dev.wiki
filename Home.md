@@ -17,10 +17,10 @@ Fork the [wiki repository](https://github.com/LaunchCodeEducation/intro-to-profe
 
 ## Class-Specific Guides
 
-* [Class 1 - Data & Variables](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-1-(Data-&-Variables))
-* [Class 2 - Conditionals & Debugging](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-2-(Conditionals-&-Debugging))
-* [Class 3 - Strings & Arrays](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-3-(Strings-&-Arrays))
-* [Class 4 - Iteration](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-4-(Iteration))
+* [Class 1 - Data & Variables](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-01-(Data-&-Variables))
+* [Class 2 - Conditionals & Debugging](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-02-(Conditionals-&-Debugging))
+* [Class 3 - Strings & Arrays](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-03-(Strings-&-Arrays))
+* [Class 4 - Loops](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-04-(Loops))
 * [Lesson 5 - Functions](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-5-(Functions))
 * [Lesson 6 - More on Functions](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-6-(More-on-Functions))
 * [Lesson 7 - Objects & the Math Object](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-7-(Objects-&-Math))
