@@ -1,12 +1,12 @@
-# Lesson 3: Strings and Arrays
+# Class 3: Strings and Arrays
 
-## In the prep work for this lesson, the students learned:
+## In the [prep work for this lesson](https://education.launchcode.org/intro-to-web-dev-curriculum/stringing-characters-together/index.html), the students learned:
 
 1. What strings and arrays represent and that strings are _immutable_.
 1. How to use bracket notation to:
    1. Index into a string or array.
    1. Update array elements.
-1. [6 common string methods](https://education.launchcode.org/intro-to-professional-web-dev/chapters/strings/string-methods.html) and [13 common array methods](https://education.launchcode.org/intro-to-professional-web-dev/chapters/arrays/array-methods.html).
+1. [6 common string methods](https://education.launchcode.org/intro-to-web-dev-curriculum/stringing-characters-together/reading/string-methods/index.html) and [13 common array methods](https://education.launchcode.org/intro-to-web-dev-curriculum/arrays/reading/array-methods/index.html).
 1. How to use template literals and how to include newlines (``\n``) and tabs (``\t``) in ``console.log`` output.
 1. How to create and access a multi-dimensional array.
 
@@ -15,7 +15,7 @@
 ### Announcements
 
 #### For Part-Time Students:
-1. Remind students of the due date for the first graded assignment.
+1. Remind students of the due date for the first graded assignment
 1. Other items as needed...
 
 #### For Full-Time Students:
@@ -37,10 +37,10 @@
    1. Review method chaining.
    1. Discuss the quirks in how JavaScript sorts an array of numbers and how we work around this.
 1. Studio intro:
-   1. The studio is a fairly straightforward application of string and array methods. Remind students that their TFs and the appendices in the book are good for syntax reminders.
+   1. The studio is a fairly straightforward application of string and array methods. Remind students that the appendices in the book are good for syntax reminders.
    1. This studio is also a great time to play around with the code. Encourage the students to ask themselves "What if I try..." after completing a particular step in the activity.
 
-## Studio (TF Notes)
+## Studio (IA Notes)
 
 1. Part 2 of the studio, "Array and String Conversion", introduces students to working in code that contains unit tests.
    1. Instructions have been provided in the textbook and starter code.  An appendix has also been created to help students work in starter code like this.
@@ -49,7 +49,8 @@
    1. Setting up template literals.
    1. Remembering to convert numerical user inputs from strings to numbers.
    1. Setting up an ``if / else`` statement to validate user input.
-1. Deal with the issues above as they occur in your session - this is a good time for individual check-ins.
+   1. Running the correct file in the terminal. (For studios with unit tests, like the graded assignment, they'll need to run a different file than the one they're editing. Learners may notice that none of the functions in `array-testing.js` are called in that file and have questions.)
+1. Deal with the issues above as they occur in your session - this is a good time for individual check-ins or rotating between groups.
 1. Encourage your students to play after they finish a particular task. Prepare some "What if..." or "What about trying..." questions for students who need a friendly prompt.
 1. After the array exercises, encourage your students to try to reduce the lines of code by implementing _method chaining_.
    1. Example: ``string.split(' ').reverse().join(', ')``.
