@@ -1,4 +1,4 @@
-# Class 1: Data and Variables
+# Class 01: Data and Variables
 
 ## In the [prep work for this lesson](https://education.launchcode.org/intro-to-web-dev-curriculum/data-and-variables/reading/index.html), the students learned:
 1. How to declare, initialize, and reassign variables
