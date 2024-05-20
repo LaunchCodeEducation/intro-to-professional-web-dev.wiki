@@ -21,7 +21,7 @@ Fork the [wiki repository](https://github.com/LaunchCodeEducation/intro-to-profe
 * [Class 2 - Conditionals & Debugging](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-02-(Conditionals-&-Debugging))
 * [Class 3 - Strings & Arrays](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-03-(Strings-&-Arrays))
 * [Class 4 - Loops](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-04-(Loops))
-* [Lesson 5 - Functions](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-5-(Functions))
+* [Class 5 - Functions](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Class-05-(Functions))
 * [Lesson 6 - More on Functions](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-6-(More-on-Functions))
 * [Lesson 7 - Objects & the Math Object](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-7-(Objects-&-Math))
 * [Lesson 8 - Modules](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Lesson-8-(Modules))
