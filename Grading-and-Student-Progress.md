@@ -2,23 +2,28 @@
 
 Attendance records, grades, and other progress indicators are in Canvas and GitHub classroom. Each data point has a specific use.
 
-Remember that *Canvas*, not replit, is the source of truth in regards to the student's status in the class.
+Remember that *Canvas*, not GitHub, is the source of truth in regards to the student's status in the class.
 
 ## Data Stored in Canvas
 
 * Attendance record
-  * Manually entered by TFs
-  * **Counts toward** final grade for students
+  * IAs give learners the attendance code each night. Learners must enter the code in Canvas to receive credit. (Attendance codes must be entered exactly as written; IAs can manually edit the grade as needed to give learners credit if they were present but made a typo.)
+  * **Does NOT count** toward final grade for students
 * Graded Assignments
-  * Manually scored and entered by TFs
+  * Manually scored and entered by IAs
+    * Some assignments have automated tests that can aid with grading
+    * Learners can resubmit as many times as needed before the deadline
   * **Counts toward** final grade for students
 * Concept Checks
   * Auto-graded
   * **Does NOT count** toward final grade for students
+* Studios
+  * Learners submit the GitHub URL for their group's work
+  * **Does NOT count** toward final grade for students
 
 ## Student Work
 
-Early in the class student work is stored in *replit.com*, while later in the class *GitHub repositories* are used.
+*GitHub repositories* are used.
 
 ### Part-Time Students
 1. Exercise Solutions: These are at-home practice. Reviewed but **NOT graded**.
@@ -34,11 +39,11 @@ Early in the class student work is stored in *replit.com*, while later in the cl
 # Grading
 
 ## Solutions
-Solutions for Unit 1 Intro to Professional Web Development are in gitlab.
+Solutions for Unit 1 Intro to Professional Web Development are in GitHub.
 
-[Exercise and studio solutions.](https://gitlab.com/LaunchCodeEducation/intro-to-professional-web-dev-js)
+[Exercise and studio solutions.](https://github.com/LaunchCodeEducation/intro-to-web-dev-projects-solutions)
 
-[Graded assignment solutions.](https://gitlab.com/LaunchCodeEducation/github-classroom-autograded-assignments/js-unit-1) 
+[Graded assignment solutions.](https://github.com/LaunchCodeEducation/intro-to-web-dev-projects-solutions/tree/main/graded-assignments) 
 
 Ask a LaunchCode staff member to add you to the repository.
 
@@ -57,16 +62,20 @@ The textbook and Canvas have graded assignments instructions and requirements fo
 Record graded assignment scores in Canvas.
 
 1. Review the student's work
-   * Work will be in GitHub Classroom
+   * Work will be in GitHub
    * A live demo from the student is required.
    * GitHub Classroom provides a quick visual indicator for a pass and fail:
       * PASS: Green checkmark indicating that the student's code passed all tests and meets all requirements
       * FAIL: Red "x" if the code does not pass tests or meet all requirements.
-   * Every graded assignment has a repo in GitLab. Rubrics are in README files. Use the rubric to double-check that the student's solution meets all requirements. If something is missing, do NOT use the rubric as feedback. Tell the student directly what elements are missing.
+      * Automated tests can help with grading but are not a substitute for running their code yourself
+   * Every graded assignment has [a directory in GitHub](https://github.com/LaunchCodeEducation/intro-to-web-dev-projects-solutions/tree/main/graded-assignments). Rubrics are in README files. Use the rubric to double-check that the student's solution meets all requirements. If something is missing, do NOT use the rubric as feedback. Tell the student directly what elements are missing.
 1. Enter grade in Canvas
-   * If the code meets the requirements, then mark the assignment complete in Canvas
+   * Use this scale
+     * No Credit (0) - Program runs unsuccessfully and no tests have passed or learner fails to submit the assignment.
+     * Half Credit (0.5) - Assignment is submitted and has been reviewed yet requires revisions.
+     * Full Credit (1) - Program runs successfully, all tests locally and the auto-grader has passed.
+You can also mark an assignment as 0.9 if everything passes but the learner still needs to do their demo and then increase to 1 once they've demoed.
    * More about feedback in the [feedback section](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress#feedback)
-
 
 ### Canvas Grade Form
 
@@ -120,12 +129,12 @@ The student's work and data in Canvas can be used to gauge how well the student 
 * Studios
   * These are more complex practice problems done either in assigned small groups or independently.  
   * These are to be completed after lecture, and are NOT part of the assigned prep work.
-  * Solutions are stored in GitLab.
+  * Solutions are stored in GitHub.
 * Graded Assignments
   * This is where students put multiple concepts together to solve a larger problem.
   * Students often struggle getting started and then combining all the required concepts.
   * Student work can be seen in GitHub classroom.
-  * Solutions and rubrics are stored in GitLab.
+  * Solutions and rubrics are stored in GitHub.
 
 ## GitHub Classroom Graded Assignment Overview
 
