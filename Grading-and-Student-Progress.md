@@ -59,7 +59,7 @@ Starter code for graded assignments is in GitHub Classroom.  The starter code co
 
 The textbook and Canvas have graded assignments instructions and requirements for the students.  
 
-Record graded assignment scores in Canvas.
+Record graded assignment scores in Canvas. See the [Virtual Instructional Assistant Assignment Grading Walkthrough](https://docs.google.com/document/d/1XQ19CVsOas0LqIYKMAK0EbLuT2k-msoXrjPhDCyh-es/edit#heading=h.z1kofs8kybax) for an in-depth walkthrough of grading
 
 1. Review the student's work
    * Work will be in GitHub
@@ -73,7 +73,7 @@ Record graded assignment scores in Canvas.
    * Use this scale
      * No Credit (0) - Program runs unsuccessfully and no tests have passed or learner fails to submit the assignment.
      * Half Credit (0.5) - Assignment is submitted and has been reviewed yet requires revisions.
-     * Full Credit (1) - Program runs successfully, all tests locally and the auto-grader has passed.
+     * Full Credit (1) - Program runs successfully, all tests locally and the auto-grader has passed. _Note: The Auto-Grader can be inaccurate at times, so please note that a passing auto-grader is not required for a passing assignment grade._
 You can also mark an assignment as 0.9 if everything passes but the learner still needs to do their demo and then increase to 1 once they've demoed.
    * More about feedback in the [feedback section](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress#feedback)
 
@@ -95,6 +95,10 @@ You can also mark an assignment as 0.9 if everything passes but the learner stil
 <img style="width: 500px;" src="https://raw.githubusercontent.com/LaunchCodeEducation/intro-to-professional-web-dev-wiki/master/wiki-materials/canvas-grade-submission.png"/>
 </div>
 
+### Speed Grader
+While in Canvas, navigate to the “Assignments” hyperlink located in the left-handed column and select the specific assignment you’ll be grading. Once loaded, click the “SpeedGrader” hyperlink in the top right column of the page.
+
+In the Speedgrader, you can cycle through your learner submissions and issue grades accordingly. On the page you should see a screenshot of their GitHub repo and a link to navigate to the assignment for further inspection of their code.
 # Viewing Submission in GitHub Classroom
 
 <div>
@@ -110,7 +114,7 @@ Features to note:
 
 ## **Warning** Do Not Edit Assignment
 
-As instructors and TFs, you have edit rights to assignments in GitHub classrooms. However, please do not exercise this right at any time. If you notice an issue with the 
+As instructors and IAs, you have edit rights to assignments in GitHub classrooms. However, please do not exercise this right at any time. If you notice an issue with the 
 material, [notify us](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Course-Overview-and-Structure#Bug-and-Issue-Reporting) to address it.
 
 
