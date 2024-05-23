@@ -45,6 +45,8 @@
 ## Studio (IA Notes)
 
 ### Class 5 Studio
+**Solution: [solution.js](https://github.com/LaunchCodeEducation/intro-to-web-dev-projects-solutions/blob/main/studios/loops/solution.js)**
+
 1. Reminder: the studio is broken into parts for a reason! Many learners may read the initial paragraph and want to jump right in, but that would be doing themselves a disservice.
 1. This is a problem that is possible with an inefficient, brute force solution. Encourage groups who take that route to take a step back and seek out a more elegant solution.
 1. Encourage any groups who finish early to attempt the bonus missions
