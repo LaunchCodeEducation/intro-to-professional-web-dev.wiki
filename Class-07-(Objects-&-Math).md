@@ -1,6 +1,6 @@
-# Lesson 7: Objects and the Math Object
+# Class 7: Objects and the Math Object
 
-## In the prep work for this lesson, the students learned:
+## In the [prep work for this lesson](https://education.launchcode.org/intro-to-web-dev-curriculum/objects-and-math/index.html), the students learned:
 1. That objects are collections of several key/value pairs.
 1. How to write object literals using bracket notation.
 1. How to access and modify the properties of an object.
@@ -32,8 +32,9 @@
 1. Q & A for the exercises.
 1. Intro for the studio.
 
-## Studio (TF Notes)
+## Studio (IA Notes)
 
 ### Lesson 7 Studio
+**[Solution](https://github.com/LaunchCodeEducation/intro-to-web-dev-projects-solutions/tree/main/studios/objects-and-math)**
 1. In this studio, there will be math involved. For any mathphobic students who are struggling, remind them this is just one studio, not a whole programming career!
-1. Remember to check in with each student. This far into the class, you should be helping to guide students away from inefficient code practices and other bad habits.
+1. Remember to check in with each group. Help guide learners away from inefficient code practices and other bad habits.
