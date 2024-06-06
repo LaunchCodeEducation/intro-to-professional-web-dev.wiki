@@ -1,4 +1,4 @@
-# Lesson 8: Modules
+# Class 8: Modules
 
 ## In the prep work for this lesson, the students learned:
 1. What a module is and why programmers use them.
@@ -26,10 +26,9 @@
 1. Live code the creation of a simple function (or two). Show how to export it and then import it into a different file.
 1. How to structure the "path" when importing a module.
 1. Q & A for the prep work exercises.
-1. Non-coding studio intro. The studio is about imposter syndrome. Ask if anyone has felt like they did not belong. PEP TALK!
+1. Non-coding studio intro. The studio is about boosting confidence. Ask if anyone has felt like they did not belong. PEP TALK!
 
-
-## Studio (TF Notes)
+## Studio (IA Notes)
 
 Refer to the notes you received from LaunchCode as you prepare for and run the studio. You can also access the notes [here](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev-wiki/blob/master/wiki-materials/Building-Confidence-TA-Notes.pdf).
 
@@ -38,3 +37,4 @@ Refer to the notes you received from LaunchCode as you prepare for and run the s
 1. This studio coaches students how to build confidence in their coding skills, and recognize that self-doubt is common.
 1. Be ready to share your own experiences and tips for building confidence.
 1. Be mindful of your students' feelings and doubts.
+1. When it comes to voicing your worth (tip #6),emphasize to students that they should not sacrifice their well-being for the sake of their career. A lot of tech advice teaches junior devs that they have to give up an arm, leg, and soul for a shot in the industry. Remind students that this is NOT true!
