@@ -10,32 +10,28 @@
   * See [grading section](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress) for how to grade.
 
 ## Course Book
-* The [Intro to Professional Web Dev book](https://education.launchcode.org/intro-to-professional-web-dev/) contains the chapters to be read, exercises, studio, and assignments.
-* The book is open source, please create github issues on the [github repo](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/issues) to provide direct feedback.
-
-## Repl.it
-* [Repl.it](https://repl.it/repls) is an online code editor and code executing environment.
-* Code can be shared via the URL and forked for modification.
-* Used for coding examples, code practice, and as the students first coding environment
-* Instructors, TFs, and students will need to create their own accounts.
+* The [Intro to Professional Web Dev book](https://education.launchcode.org/intro-to-web-dev-curriculum/index.html) contains the chapters to be read, exercises, studio, and assignments.
+* The book is open source, please create github issues on the [github repo](https://github.com/LaunchCodeEducation/intro-to-web-dev-curriculum/issues) to provide direct feedback.
 
 ## GitHub Classroom
 * A way to organize, deliver, and verify coding assignments.
 * Only graded assignments require GitHub Classroom at this time.
 * See [grading section](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress) for how to grade.
 
-
 ## Github
-* Some starter code will be delivered by forking [github](https://github.com/) repositories.
-* Later on in the class students will turn in some assignments by providing a link to their repositories.
+* Starter code will be delivered by forking [github](https://github.com/) repositories.
+* Students will turn in assignments by providing a link to their repositories.
  
 ## Slack
 * [Slack](https://slack.com) is a popular messaging tool that is used in the class.
 * LaunchCode staff will send out an invitation to the Slack group specific to your class.
-* Slack is a great tool to create community in your classroom.  
+* Slack is a great tool to create community in your classroom.
+* Encourage learners to contact TAs via Slack rather than through Canvas (except for feedback on graded assignments)  
 
 ## Student Tutorials
-The online course book contains short tutorials for the students on how to use Canvas and repl.it.
-* [Introduction to Canvas](https://education.launchcode.org/intro-to-professional-web-dev/chapters/introduction/class-platforms.html)
-* [Introduction to repl.it](https://education.launchcode.org/intro-to-professional-web-dev/chapters/introduction/class-platforms.html#repl-it)
-* [Creating a repl.it account](https://education.launchcode.org/intro-to-professional-web-dev/chapters/how-programs-work/hello-world.html#create-a-repl-it-account)
+The online course book contains short tutorials for the students on how to use Canvas and install the tools needed.
+* [Introduction to Canvas](https://education.launchcode.org/intro-to-web-dev-curriculum/introduction/reading/class-platforms/index.html)
+* [Installing Git](https://education.launchcode.org/intro-to-web-dev-curriculum/installations/install-git/index.html)
+* [Installing Node](https://education.launchcode.org/intro-to-web-dev-curriculum/installations/install-node/index.html)
+* [Installing Visual Studio Code](https://education.launchcode.org/intro-to-web-dev-curriculum/installations/install-visual-studio/index.html)
+
