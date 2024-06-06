@@ -30,7 +30,7 @@
 
 ## Studio (IA Notes)
 
-Refer to [Studio: Confidence Building (TA Notes)](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev-wiki/blob/main/wiki-materials/Building-Confidence-TA-Notes.pdf).
+Refer to [Studio: Confidence Building (TA Notes)](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev-wiki/blob/main/wiki-materials/Building-Confidence-TA-Notes.pdf) and [the textbook](https://education.launchcode.org/intro-to-web-dev-curriculum/modules/studio/index.html). **This is a non-coding studio.**
 
 ### Lesson 8 Studio
 
