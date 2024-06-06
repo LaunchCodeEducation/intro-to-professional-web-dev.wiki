@@ -35,9 +35,9 @@ Remember that *Canvas*, not GitHub, is the source of truth in regards to the stu
 *GitHub repositories* are used.
 
 ### Part-Time Students
-1. Exercise Solutions: These are at-home practice. Reviewed but **NOT graded**.
-1. Studio Solutions: In-class practice that is reviewed but **NOT graded**.
-1. Graded Assignment Solutions: At-home work that **is graded**.
+1. Exercise Solutions: These are at-home practice. **NOT graded**.
+1. Studio Solutions: In-class practice done in small groups. The course instructor provides a solution walkthrough at the next class or via recording **NOT graded**.
+1. Graded Assignment Solutions: At-home work that **is graded**. Must be done entirely independently -- learners cannot share code or work together
 
 ### Full-Time Students
 1. Exercise Solutions: Students work on these during Prep Work time.  Reviewed but **NOT graded**.
@@ -81,8 +81,8 @@ Record graded assignment scores in Canvas. See the [Virtual Instructional Assist
    * Use this scale
      * No Credit (0) - Program runs unsuccessfully and no tests have passed or learner fails to submit the assignment.
      * Half Credit (0.5) - Assignment is submitted and has been reviewed yet requires revisions.
-     * Full Credit (1) - Program runs successfully, all tests locally and the auto-grader has passed. _Note: The Auto-Grader can be inaccurate at times, so please note that a passing auto-grader is not required for a passing assignment grade._
-You can also mark an assignment as 0.9 if everything passes but the learner still needs to do their demo and then increase to 1 once they've demoed.
+     * Full Credit, Pre-Demo (0.9) - Program runs successfully, all tests locally and the auto-grader has passed.
+     * Full Credit (1) - Program runs successfully, all tests locally passed, and the learner has successfully demoed their code. _Note: The Auto-Grader can be inaccurate at times, so please note that a passing auto-grader is not required for a passing assignment grade._
    * More about feedback in the [feedback section](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress#feedback)
 1. Have the learner [conduct a demo](https://github.com/LaunchCodeEducation/intro-to-professional-web-dev/wiki/Grading-and-Student-Progress#live-demos)
 
